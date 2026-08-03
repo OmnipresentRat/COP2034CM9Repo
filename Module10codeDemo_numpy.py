@@ -1,3 +1,6 @@
+# Name: Nicholas Vollmer
+# Date: 8/3/26
+
 #!usr/bin/env python3
 #Module10codeDemo_numpy.py
 
